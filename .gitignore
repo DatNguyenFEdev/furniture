@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env*
+!.env.example
+.data/
+.taste-skill/
+.wrangler/
+.dev.vars*
+/.aws
+/.agents/
+/.codex/
+/wrangler.jsonc

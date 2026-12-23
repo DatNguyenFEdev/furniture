@@ -1,0 +1,18 @@
+@import url("/fonts/font.css");
+
+:root {
+  --ivory: #f7f5f0;
+  --charcoal: #1c1c1c;
+  --walnut: #795c45;
+  --sand: #d8cbb8;
+  --gold: #b49a72;
+  --paper: #eee9df;
+  --ink-soft: #58534a;
+  --line: #d7cfc2;
+  --display: "Cormorant Garamond", "Nếp Serif", Georgia, serif;
+  --body: "Be Vietnam Pro", "Nếp Sans", Arial, sans-serif;
+  --edge: clamp(24px, 5.55vw, 88px);
+  --section: clamp(76px, 9vw, 144px);
+  --header: 78px;
+  --ease: cubic-bezier(.2,.72,.27,1);
+}
